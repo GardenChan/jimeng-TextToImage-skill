@@ -1,6 +1,6 @@
 # 即梦文生图 Skill (Jimeng Text-to-Image)
 
-一个用于 [CodeBuddy](https://www.codebuddy.ai/) 的 Skill 扩展包，提供基于火山引擎**即梦文生图 3.1 API** 的 AI 图片生成能力。
+一个基于火山引擎**即梦文生图 3.1 API** 的 AI 图片生成 Skill，通过自然语言描述即可生成高质量图片。
 
 ## ✨ 功能特性
 
@@ -44,9 +44,9 @@ pip install requests
 
 ## 📖 使用方式
 
-### 作为 CodeBuddy Skill 使用
+### 作为 Skill 使用
 
-将 `jimeng-text-to-image/` 目录放到 CodeBuddy 的 skills 目录中，然后在对话中提及生图相关需求即可自动触发。
+将 `jimeng-text-to-image/` 目录放到支持 Skill 机制的 AI 助手的 skills 目录中，即可在对话中通过生图相关需求自动触发。
 
 触发关键词：`生成图片`、`画一张`、`文生图`、`generate an image`、`draw`、`create a picture` 等。
 
