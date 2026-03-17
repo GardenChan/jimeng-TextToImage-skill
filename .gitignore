@@ -1,0 +1,22 @@
+# CodeBuddy 工作目录
+.codebuddy/
+
+# 打包产物
+*.zip
+
+# 运行时生成的配置和图片
+.jimeng-config.json
+generated-images/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
